@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Caller ID App</string>
+    <string name="service_running">Caller ID Service is running</string>
+    <string name="start_service">Start Service</string>
+    <string name="stop_service">Stop Service</string>
+    <string name="service_status">Service Status: %s</string>
+    <string name="running">Running</string>
+    <string name="stopped">Stopped</string>
+    <string name="last_caller">Last Caller: %s</string>
+</resources>
